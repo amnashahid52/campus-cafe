@@ -1,3 +1,4 @@
+import MenuCard from '../components/MenuCard';
 import { FlatList, StyleSheet, Text, View } from 'react-native';
 
 const menu = [{ id: '1', name: 'Zinger Burger', price: 350 },
@@ -16,7 +17,9 @@ export default function Index() {
       <FlatList
         data={menu}
         keyExtractor={(item) => item.id}
-        renderItem={({ item }) => <Text>{item.name} - {item.price}</Text>}
+        renderItem={({ item }) =>  (
+             <MenuCard name={item.name} price={item.price} details={item.details} />
+)}
         ListEmptyComponent={<Text>No items found</Text>}
       />
     </View>
