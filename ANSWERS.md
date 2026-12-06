@@ -7,7 +7,7 @@
 | **Docs link** | react-native-async-storage.github.io/async-storage | docs.expo.dev/versions/latest/sdk/sqlite | supabase.com/docs | firebase.google.com/docs/firestore |
 | **Storage structure** | Key-value NoSQL | Tabular SQL | Tabular SQL | Object-based NoSQL |
 | **Best data type** | Small flexible data | Structured data | Structured data | Flexible data |
-| **Offline support** | Yes, on phone | Yes, on phone | Needs internet | Offline cache, SDK dependent |
+| **Offline support** | Yes, on phone | Yes, on phone | No built-in offline support | Offline cache, Android/iOS/web only |
 | **Ideal use case** | Settings, session, flags | Large local data | Backend with relations | Real-time synced data |
 | **Scalability** | Low | Medium | High | High |
 
